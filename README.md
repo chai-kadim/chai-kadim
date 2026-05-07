@@ -1,4 +1,4 @@
-## Hi there 👋
+tinkering - more to come 
 
 <!--
 **chai-kadim/chai-kadim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
